@@ -5,6 +5,7 @@
 * [Mukul Yadav](https://www.linkedin.com/in/mukulji/)
 * [**Dhruv Shetty**](https://github.com/DhruvShetty22/)
 * [Manish Kumar Sinha](https://github.com/manishXcoder/)
+* [Rijul Kathpal](https://github.com/rijulkathpal)
 * [Aditya Gupta](https://github.com/coderAditya12)
 * [Hari sudan](https://twitter.com/harisudan96)
 * [Arya Sharma](https://github.com/Aryasharma001)
