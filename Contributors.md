@@ -73,6 +73,7 @@
 * [Sugyani Manjari Dash](https://github.com/Sugyani31)
 * [Kuldepe](https://github.com/kuldeep)
 * [qijinhaocode](https://github.com/qijinhaocode)
+- [Lalit Singhal](https://github.com/lalit-code) - Hello, this is my first open-source contribution!
 * [Vagdevi Surarapu](https://github.com/Vagdevi007)
 * [Aman kayat](https://github.com/amankayat)
 * [Umesh Badsara](https://www.instagram.com/badsara_umesh/)
