@@ -7,6 +7,7 @@
 * [Manish Kumar Sinha](https://github.com/manishXcoder/)
 * [Rijul Kathpal](https://github.com/rijulkathpal)
 * [Aditya Gupta](https://github.com/coderAditya12)
+* [amirplop](https://github.com/amirplop)
 * [Hari sudan](https://twitter.com/harisudan96)
 * [Arya Sharma](https://github.com/Aryasharma001)
 * [Devanshu Masodker](https://github.com/Devanshumasodker)
